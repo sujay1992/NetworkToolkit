@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Server racks (same as normal icon but shifted left) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M2,4h14v5h-14zM2,10h14v5h-14zM2,16h14v4h-14z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M4,6h4v1h-4zM4,12h4v1h-4zM4,18h4v1h-4z" />
+    <!-- Warning triangle on top-right -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M20,4l3,6h-6zM19.5,7.5h1v1.5h-1zM19.5,9.5h1v0.5h-1z" />
+</vector>

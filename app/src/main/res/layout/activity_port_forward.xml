@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Rules list -->
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Forwarding Rules" android:textSize="16sp" android:textStyle="bold" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rulesList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp" />
+
+    <!-- Add rule section -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:cardElevation="2dp"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="12dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Add Rule" android:textSize="14sp" android:textStyle="bold" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginTop="4dp">
+                <EditText android:id="@+id/etListenPort" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1"
+                    android:inputType="number" android:hint="Listen port" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text=" → " android:textSize="18sp" android:gravity="center" />
+                <EditText android:id="@+id/etTargetHost" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="2"
+                    android:inputType="text" android:hint="Target host" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text=":" android:textSize="18sp" />
+                <EditText android:id="@+id/etTargetPort" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1"
+                    android:inputType="number" android:hint="Port" />
+            </LinearLayout>
+
+            <Button android:id="@+id/btnAddRule" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Add Rule"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Global settings -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Threads:" android:textSize="12sp" />
+        <EditText android:id="@+id/etMaxThreads" android:layout_width="50dp"
+            android:layout_height="wrap_content" android:inputType="number"
+            android:textSize="12sp" android:layout_marginStart="4dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="  Buf:" android:textSize="12sp" />
+        <EditText android:id="@+id/etBufferSize" android:layout_width="60dp"
+            android:layout_height="wrap_content" android:inputType="number"
+            android:textSize="12sp" android:layout_marginStart="4dp" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="4dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Connect Timeout:" android:textSize="12sp" />
+        <EditText android:id="@+id/etConnectTimeout" android:layout_width="40dp"
+            android:layout_height="wrap_content" android:inputType="number"
+            android:textSize="12sp" android:layout_marginStart="4dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="  Recv Timeout:" android:textSize="12sp" />
+        <EditText android:id="@+id/etRecvTimeout" android:layout_width="40dp"
+            android:layout_height="wrap_content" android:inputType="number"
+            android:textSize="12sp" android:layout_marginStart="4dp" />
+    </LinearLayout>
+
+    <Switch android:id="@+id/swLogging" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Enable Logging" />
+
+    <!-- Start/Stop -->
+    <Button android:id="@+id/btnStartStop" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Start"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Listen Address" android:textSize="12sp" android:textColor="#666" />
+        <EditText android:id="@+id/etListenAddr" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="text" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Listen Port" android:textSize="12sp" android:textColor="#666" />
+        <EditText android:id="@+id/etListenPort" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="number" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="CA Certificate Path" android:textSize="12sp" android:textColor="#666"
+            android:layout_marginTop="12dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <EditText android:id="@+id/etCaCert" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:inputType="text" android:hint="/sdcard/certs/ca.pem" />
+            <Button android:id="@+id/btnBrowseCaCert" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Browse"
+                android:textSize="12sp" android:minWidth="0dp"
+                android:paddingStart="12dp" android:paddingEnd="12dp" />
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="CA Private Key Path" android:textSize="12sp" android:textColor="#666" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <EditText android:id="@+id/etCaKey" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:inputType="text" android:hint="/sdcard/certs/ca-key.pem" />
+            <Button android:id="@+id/btnBrowseCaKey" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Browse"
+                android:textSize="12sp" android:minWidth="0dp"
+                android:paddingStart="12dp" android:paddingEnd="12dp" />
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Dump Mode" android:textSize="12sp" android:textColor="#666"
+            android:layout_marginTop="12dp" />
+        <Spinner android:id="@+id/spinnerDumpMode" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Dump Directory" android:textSize="12sp" android:textColor="#666" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <EditText android:id="@+id/etDumpDir" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:inputType="text" android:hint="/sdcard/mitm_dumps" />
+            <Button android:id="@+id/btnBrowseDumpDir" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Browse"
+                android:textSize="12sp" android:minWidth="0dp"
+                android:paddingStart="12dp" android:paddingEnd="12dp" />
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Dump Scope" android:textSize="12sp" android:textColor="#666" />
+        <Spinner android:id="@+id/spinnerDumpScope" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="PCAP IP Mode" android:textSize="12sp" android:textColor="#666" />
+        <Spinner android:id="@+id/spinnerPcapIpMode" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Max Threads" android:textSize="12sp" android:textColor="#666"
+            android:layout_marginTop="12dp" />
+        <EditText android:id="@+id/etMaxThreads" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="number" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Connect Timeout (sec)" android:textSize="12sp" android:textColor="#666" />
+        <EditText android:id="@+id/etConnectTimeout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="number" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Cert Cache Size" android:textSize="12sp" android:textColor="#666" />
+        <EditText android:id="@+id/etCertCacheSize" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="number" />
+
+        <Switch android:id="@+id/swLogging" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Enable Logging"
+            android:layout_marginTop="12dp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <Button android:id="@+id/btnSave" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="Save" android:layout_marginEnd="8dp" />
+            <Button android:id="@+id/btnStartStop" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="Start" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

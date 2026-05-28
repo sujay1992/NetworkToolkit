@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Listen Address" android:textSize="12sp" android:textColor="#666" />
+        <EditText android:id="@+id/etListenAddr" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="text" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Listen Port" android:textSize="12sp" android:textColor="#666" />
+        <EditText android:id="@+id/etListenPort" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="number" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Max Threads" android:textSize="12sp" android:textColor="#666"
+            android:layout_marginTop="12dp" />
+        <EditText android:id="@+id/etMaxThreads" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="number" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Buffer Size (bytes)" android:textSize="12sp" android:textColor="#666" />
+        <EditText android:id="@+id/etBufferSize" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="number" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Connect Timeout (sec)" android:textSize="12sp" android:textColor="#666" />
+        <EditText android:id="@+id/etConnectTimeout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="number" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Recv Timeout (sec)" android:textSize="12sp" android:textColor="#666" />
+        <EditText android:id="@+id/etRecvTimeout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="number" />
+
+        <Switch android:id="@+id/swLogging" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Enable Logging"
+            android:layout_marginTop="12dp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <Button android:id="@+id/btnSave" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="Save" android:layout_marginEnd="8dp" />
+            <Button android:id="@+id/btnStartStop" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="Start" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
